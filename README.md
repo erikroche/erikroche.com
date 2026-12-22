@@ -28,7 +28,7 @@ This project utilizes the following technologies:
 - Netlify
 
 ## Contributing
-I have taken inspiration from [ZIRTROX](https://github.com/ZIRTR0X)'s personal website.
+I have forked this from [ZIRTROX](https://github.com/ZIRTR0X)'s personal website.
 
 ## Disclaimer
 
